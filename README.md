@@ -1,0 +1,27 @@
+# OpenDevin Prototype
+
+Developer-agent skeleton inspired by OpenDevin project flow.
+
+## Why this repo
+
+This repo is part of a curated AI-agent portfolio for **phiphng**.
+
+## MVP
+
+- Agent loop scaffold
+- Tool abstraction layer
+- Prompt templates
+- Evaluation checklist
+
+## Quickstart
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python src/main.py
+```
+
+## Status
+
+Starter scaffold ready for extension.
